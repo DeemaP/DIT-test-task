@@ -21,7 +21,6 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
         указывается в запросе к микросервису. Пользователь в запросе представляется ввиде строки
         с именем пользователя.
 */
-
 @SpringBootApplication
 public class DemoApplication {
 
